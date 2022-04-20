@@ -164,4 +164,12 @@ python3 x.py build
 python3 x.py install
 ```
 
-Now you can tar `/path/to/install/rustc-on-target` directory and copy it over to the target machine.
+Now you can pack `/path/to/install/rustc-on-target` directory and copy it over to the target machine.
+You can then use
+
+```toml
+cargo = "/path/to/install/rustc-on-target/bin/cargo"
+rustc = "/path/to/install/rustc-on-target/bin/rustc"
+```
+
+in `config.toml` to build rustc on the target machine.
