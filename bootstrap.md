@@ -131,7 +131,7 @@ docs = false
 extended = true
 
 cargo = "/path/to/install/rustc/bin/cargo"
-cargo = "/path/to/install/rustc/bin/rustc"
+rustc = "/path/to/install/rustc/bin/rustc"
 
 host = ["loongarch64-unknown-linux-gnu"]
 
