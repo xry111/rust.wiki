@@ -1,6 +1,7 @@
 # Known to work
 
 * Build a `x86_64-unknown-linux-gnu` hosted rustc targeting `loongarch64-unknown-linux-gnu`
+* Cross-compile a rustc on `x86_64-unknown-linux-gnu` for running rustc on `loongarch64-unknown-linux-gnu`
 * Bootstrap rustc on `loongarch64-unknown-linux-gnu`
 * Build a [small toy project](https://github.com/xdu-icpc/cftool) on `loongarch64-unknown-linux-gnu`
 
