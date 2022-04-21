@@ -11,6 +11,12 @@
 libc = { git = "https://github.com/xry111/rust-libc", rev = "ce988474d9b70570ed14863526347ce940026be7" }
 cfg-expr = { git = "https://github.com/xry111/rust-cfg-expr", rev = "4d57d72c0e007d13803aabc3e956ffefdfd8e43b" }
 ```
+* Build [Mozilla JS](file:///home/xry111/git-repos/blfs/render/general/js91.html) on `loongarch-unknown-linux-gnu`
+  - Besides the well-known `config.{sub,guess}` update, a [small patch](https://gist.github.com/xry111/43241d48ac7292271cd8ade8ef0a5b91) is needed.
+  - Several tests pass on x86_64, but fails here.  Not sure if they indicate a problem in rustc, or in JS itself.  Notably `regress-422348.js`:
+```
+FAILED!  Proper overflow error reporting : Expected value 'InternalError: allocation size overflow', Actual value 'out of memory'
+```
 
 # Known issues
 
