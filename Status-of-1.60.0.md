@@ -4,6 +4,13 @@
 * Cross-compile a rustc on `x86_64-unknown-linux-gnu` for running rustc on `loongarch64-unknown-linux-gnu`
 * Bootstrap rustc on `loongarch64-unknown-linux-gnu`
 * Build a [small toy project](https://github.com/xdu-icpc/cftool) on `loongarch64-unknown-linux-gnu`
+* Build [librsvg](https://www.linuxfromscratch.org/blfs/view/systemd/general/librsvg.html) on `loongarch64-unknown-linux-gnu`
+  - An additional section in `Cargo.toml` is needed.  This also shows an example to patch crate dependencies:
+```toml
+[patch.crates-io]
+libc = { git = "https://github.com/xry111/rust-libc", rev = "ce988474d9b70570ed14863526347ce940026be7" }
+cfg-expr = { git = "https://github.com/xry111/rust-cfg-expr", rev = "4d57d72c0e007d13803aabc3e956ffefdfd8e43b" }
+```
 
 # Known issues
 
