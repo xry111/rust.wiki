@@ -34,4 +34,4 @@ FAILED!  Proper overflow error reporting : Expected value 'InternalError: alloca
 |[llvm](https://github.com/llvm/llvm-project)|WIP (not by me)|Submodule not updated, need [external LLVM](https://github.com/xry111/llvm-project/tree/xry111/loongarch-14)|
 |[object](https://crates.io/crates/object)|[Upstreamed](https://github.com/gimli-rs/object/pull/430)|[Use upstream branch](https://github.com/xry111/rust/commit/2f3875ba29c43f54b385b2eae4cd0cf4eb93dca7)|
 |[libc](https://crates.io/crates/libc)|[Code written](https://github.com/xry111/rust-libc/tree/xry111/loongarch-20220411), but blocked as Glibc is not upstreamed|[Use custom branch](https://github.com/xry111/rust/commit/b3dd9338d92c262ffd17706c9376de05483b1e7f)|
-|[psm](https://crates.io/crates/psm)|[Code written](https://github.com/xry111/rust-stacker/tree/xry111/psm-loongarch-20220411)|[Use custom branch](https://github.com/xry111/rust/commit/02da0d504824d4a4c4282b353289788d74d7fa7c)
+|[psm](https://crates.io/crates/psm)|[Under review](https://github.com/rust-lang/stacker/pull/68)|[Use custom branch](https://github.com/xry111/rust/commit/02da0d504824d4a4c4282b353289788d74d7fa7c)
