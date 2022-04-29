@@ -20,7 +20,7 @@ FAILED!  Proper overflow error reporting : Expected value 'InternalError: alloca
 
 # Known issues
 
-* The ABI handling zero-length arrays in `#[repr(C)]` structs is not compatible with GCC.
+* <del>The ABI handling zero-length arrays in `#[repr(C)]` structs is <del>not compatible with GCC</del>.
   - https://github.com/loongson/LoongArch-Documentation/issues/48
   - https://gcc.gnu.org/pipermail/gcc-patches/2022-April/593397.html
 * `error[E0472]: inline assembly is unsupported on this target`
